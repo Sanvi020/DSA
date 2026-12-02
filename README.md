@@ -92,6 +92,7 @@ Collection of my DSA problems
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sanvi020/DSA/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/Sanvi020/DSA/tree/master/0048-rotate-image) |
 | [0258-add-digits](https://github.com/Sanvi020/DSA/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanvi020/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0728-self-dividing-numbers](https://github.com/Sanvi020/DSA/tree/master/0728-self-dividing-numbers) |
@@ -150,6 +151,7 @@ Collection of my DSA problems
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Sanvi020/DSA/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/Sanvi020/DSA/tree/master/0048-rotate-image) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Sanvi020/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sanvi020/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sanvi020/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -322,6 +324,7 @@ Collection of my DSA problems
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Sanvi020/DSA/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/Sanvi020/DSA/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Sanvi020/DSA/tree/master/0419-battleships-in-a-board) |
 | [1254-number-of-closed-islands](https://github.com/Sanvi020/DSA/tree/master/1254-number-of-closed-islands) |
