@@ -132,6 +132,7 @@ Collection of my DSA problems
 | [2351-first-letter-to-appear-twice](https://github.com/Sanvi020/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Sanvi020/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/Sanvi020/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sanvi020/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -335,6 +336,7 @@ Collection of my DSA problems
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Sanvi020/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0148-sort-list](https://github.com/Sanvi020/DSA/tree/master/0148-sort-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sanvi020/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sanvi020/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Merge Sort
 |  |
 | ------- |
