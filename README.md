@@ -63,6 +63,7 @@ Collection of my DSA problems
 | [0965-univalued-binary-tree](https://github.com/Sanvi020/DSA/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/Sanvi020/DSA/tree/master/1254-number-of-closed-islands) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Sanvi020/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanvi020/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -168,6 +169,7 @@ Collection of my DSA problems
 | [1352-product-of-the-last-k-numbers](https://github.com/Sanvi020/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sanvi020/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Sanvi020/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanvi020/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sanvi020/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sanvi020/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sanvi020/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -222,6 +224,7 @@ Collection of my DSA problems
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Sanvi020/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/Sanvi020/DSA/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/Sanvi020/DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanvi020/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -332,6 +335,7 @@ Collection of my DSA problems
 | [0200-number-of-islands](https://github.com/Sanvi020/DSA/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Sanvi020/DSA/tree/master/0419-battleships-in-a-board) |
 | [1254-number-of-closed-islands](https://github.com/Sanvi020/DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanvi020/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Sanvi020/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
 |  |
