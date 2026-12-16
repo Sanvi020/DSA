@@ -124,6 +124,7 @@ Collection of my DSA problems
 | [0678-valid-parenthesis-string](https://github.com/Sanvi020/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Sanvi020/DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sanvi020/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0942-di-string-match](https://github.com/Sanvi020/DSA/tree/master/0942-di-string-match) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Sanvi020/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Sanvi020/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Sanvi020/DSA/tree/master/1422-maximum-score-after-splitting-a-string) |
@@ -165,6 +166,7 @@ Collection of my DSA problems
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sanvi020/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanvi020/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0697-degree-of-an-array](https://github.com/Sanvi020/DSA/tree/master/0697-degree-of-an-array) |
+| [0942-di-string-match](https://github.com/Sanvi020/DSA/tree/master/0942-di-string-match) |
 | [1254-number-of-closed-islands](https://github.com/Sanvi020/DSA/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sanvi020/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sanvi020/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -255,6 +257,7 @@ Collection of my DSA problems
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Sanvi020/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sanvi020/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0942-di-string-match](https://github.com/Sanvi020/DSA/tree/master/0942-di-string-match) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sanvi020/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Sanvi020/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Sanvi020/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -342,6 +345,7 @@ Collection of my DSA problems
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Sanvi020/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0148-sort-list](https://github.com/Sanvi020/DSA/tree/master/0148-sort-list) |
+| [0942-di-string-match](https://github.com/Sanvi020/DSA/tree/master/0942-di-string-match) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sanvi020/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sanvi020/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Merge Sort
