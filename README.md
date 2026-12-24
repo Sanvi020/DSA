@@ -95,6 +95,7 @@ Collection of my DSA problems
 | [0002-add-two-numbers](https://github.com/Sanvi020/DSA/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Sanvi020/DSA/tree/master/0048-rotate-image) |
 | [0258-add-digits](https://github.com/Sanvi020/DSA/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Sanvi020/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanvi020/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0728-self-dividing-numbers](https://github.com/Sanvi020/DSA/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sanvi020/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -392,4 +393,8 @@ Collection of my DSA problems
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sanvi020/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sanvi020/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
