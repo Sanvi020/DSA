@@ -103,6 +103,7 @@ Collection of my DSA problems
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanvi020/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sanvi020/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sanvi020/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1952-three-divisors](https://github.com/Sanvi020/DSA/tree/master/1952-three-divisors) |
 | [2235-add-two-integers](https://github.com/Sanvi020/DSA/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/Sanvi020/DSA/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Sanvi020/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -296,6 +297,7 @@ Collection of my DSA problems
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/Sanvi020/DSA/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Sanvi020/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Sorting
 |  |
@@ -369,6 +371,7 @@ Collection of my DSA problems
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Sanvi020/DSA/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/Sanvi020/DSA/tree/master/1952-three-divisors) |
 ## Sliding Window
 |  |
 | ------- |
@@ -397,4 +400,12 @@ Collection of my DSA problems
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sanvi020/DSA/tree/master/0319-bulb-switcher) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Sanvi020/DSA/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Sanvi020/DSA/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
